@@ -1,0 +1,1 @@
+# iso27001-2022-control-effectiveness-dissertation
